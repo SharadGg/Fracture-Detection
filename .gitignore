@@ -1,0 +1,47 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*.so
+
+# Virtual environments
+.env
+.venv
+venv/
+env/
+
+# Distribution / build
+dist/
+.build/
+*.egg-info/
+.dist/
+
+# Models / weights
+*.h5
+*.pt
+*.pth
+
+# Jupyter
+.ipynb_checkpoints
+
+# IDEs / editors
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Coverage
+htmlcov/
+.coverage
+coverage.xml
+
+# Python packaging
+pip-wheel-metadata/
+
+# Misc
+__pycache__/
+*.pyc
